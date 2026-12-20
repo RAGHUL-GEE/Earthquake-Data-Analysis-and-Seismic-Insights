@@ -1,2 +1,5 @@
-# Earthquake-Data-Analysis-and-Seismic-Insights
-Earthquake Data Analysis is a data analytics project that collects real-world earthquake data using the USGS API. Python and Pandas are used for data cleaning, CSV storage, and processing, while MySQL and SQL are used to store, analyze, and identify patterns in earthquake magnitude, depth, frequency, tsunami activity, and alerts.
+# 🌍 Global Earthquake Analytics Project
+# 📌 Project Overview
+The Global Earthquake Analytics Project focuses on analyzing earthquake data collected from the United States Geological Survey (USGS).
+
+The objective is to explore global earthquake patterns, understand earthquake magnitude and depth distributions, identify trends over time, and analyze tsunami-related events using Python, SQL concepts, data visualization, and an interactive Streamlit dashboard.
