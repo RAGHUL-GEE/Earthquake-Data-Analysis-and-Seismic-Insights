@@ -4,3 +4,4 @@ duckdb
 plotly
 requests
 pymysql
+sqlalchemy
